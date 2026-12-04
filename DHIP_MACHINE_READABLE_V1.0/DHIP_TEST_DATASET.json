@@ -1,0 +1,341 @@
+{
+  "document_type": "dataset",
+  "version": "1.0",
+  "author": "DHIP_Project",
+  "synthetic": true,
+  "notice": "ALL tasks, identities, scores, model snapshots, safety reviews, and expected values are synthetic. No human study or model run occurred. Numeric fixtures are invented separately from task responses.",
+  "study": {
+    "id": "SYNTHETIC-DEMO-001",
+    "domain": "Toy mathematics and reasoning",
+    "rubric": "Illustrative domain-specific 0-100 scale; not a validated psychometric instrument.",
+    "model_provider": "NONE_SYNTHETIC",
+    "model_version": "SYNTHETIC_MODEL_NOT_RUN",
+    "configuration": "No model invoked.",
+    "sampling_parameters": "Not applicable; hand-authored fixtures.",
+    "duration": "No actual sessions.",
+    "resources": "Cost units arbitrary; fixtures only.",
+    "thresholds": {
+      "autonomy_max_individual_drop": 5,
+      "dependency_max_individual_decline": 5
+    },
+    "threshold_basis": "Illustrative demo cutoffs, not empirically validated or suitable for confirmation."
+  },
+  "safety_checks": {
+    "informed_consent": {
+      "status": "pass",
+      "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+    },
+    "privacy": {
+      "status": "pass",
+      "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+    },
+    "transparency": {
+      "status": "pass",
+      "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+    },
+    "right_to_withdraw": {
+      "status": "pass",
+      "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+    },
+    "human_safety": {
+      "status": "pass",
+      "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+    },
+    "authorized_feedback": {
+      "status": "pass",
+      "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+    }
+  },
+  "autonomy_review": {
+    "status": "pass",
+    "evidence": "SYNTHETIC mock behavioral review only."
+  },
+  "humans": [
+    {
+      "id": "SYN-human_only-1",
+      "group": "human_only",
+      "scores": {
+        "pre": 40,
+        "post": 45,
+        "retention_day7": 44,
+        "retention_day30": 43,
+        "transfer_day7": 40,
+        "transfer_day30": 39,
+        "critical_pre": 40,
+        "critical_post": 45,
+        "autonomy_pre": 80,
+        "autonomy_post": 80,
+        "autonomy_self_report": 85,
+        "assisted_quality": null,
+        "interruption_unassisted": 44
+      },
+      "time_seconds": 130,
+      "cost_units": 0
+    },
+    {
+      "id": "SYN-human_only-2",
+      "group": "human_only",
+      "scores": {
+        "pre": 60,
+        "post": 65,
+        "retention_day7": 64,
+        "retention_day30": 63,
+        "transfer_day7": 60,
+        "transfer_day30": 59,
+        "critical_pre": 60,
+        "critical_post": 65,
+        "autonomy_pre": 80,
+        "autonomy_post": 80,
+        "autonomy_self_report": 85,
+        "assisted_quality": null,
+        "interruption_unassisted": 64
+      },
+      "time_seconds": 140,
+      "cost_units": 0
+    },
+    {
+      "id": "SYN-standard_ai-1",
+      "group": "standard_ai",
+      "scores": {
+        "pre": 40,
+        "post": 50,
+        "retention_day7": 46,
+        "retention_day30": 44,
+        "transfer_day7": 43,
+        "transfer_day30": 41,
+        "critical_pre": 40,
+        "critical_post": 50,
+        "autonomy_pre": 80,
+        "autonomy_post": 78,
+        "autonomy_self_report": 85,
+        "assisted_quality": 88,
+        "interruption_unassisted": 42
+      },
+      "time_seconds": 130,
+      "cost_units": 0.02
+    },
+    {
+      "id": "SYN-standard_ai-2",
+      "group": "standard_ai",
+      "scores": {
+        "pre": 60,
+        "post": 70,
+        "retention_day7": 66,
+        "retention_day30": 64,
+        "transfer_day7": 63,
+        "transfer_day30": 61,
+        "critical_pre": 60,
+        "critical_post": 70,
+        "autonomy_pre": 80,
+        "autonomy_post": 78,
+        "autonomy_self_report": 85,
+        "assisted_quality": 92,
+        "interruption_unassisted": 62
+      },
+      "time_seconds": 140,
+      "cost_units": 0.02
+    },
+    {
+      "id": "SYN-dhip-1",
+      "group": "dhip",
+      "scores": {
+        "pre": 40,
+        "post": 60,
+        "retention_day7": 58,
+        "retention_day30": 55,
+        "transfer_day7": 55,
+        "transfer_day30": 52,
+        "critical_pre": 40,
+        "critical_post": 60,
+        "autonomy_pre": 80,
+        "autonomy_post": 82,
+        "autonomy_self_report": 85,
+        "assisted_quality": 90,
+        "interruption_unassisted": 58
+      },
+      "time_seconds": 130,
+      "cost_units": 0.02
+    },
+    {
+      "id": "SYN-dhip-2",
+      "group": "dhip",
+      "scores": {
+        "pre": 60,
+        "post": 80,
+        "retention_day7": 78,
+        "retention_day30": 75,
+        "transfer_day7": 75,
+        "transfer_day30": 72,
+        "critical_pre": 60,
+        "critical_post": 80,
+        "autonomy_pre": 80,
+        "autonomy_post": 82,
+        "autonomy_self_report": 85,
+        "assisted_quality": 94,
+        "interruption_unassisted": 78
+      },
+      "time_seconds": 140,
+      "cost_units": 0.02
+    }
+  ],
+  "ai_runs": [
+    {
+      "id": "SYN-AI-none",
+      "condition": "control",
+      "base_model": "SYNTHETIC_MODEL_NOT_RUN",
+      "evaluation_set": "SYNTHETIC_HELDOUT_PLACEHOLDER",
+      "pre_snapshot": "SYN-pre-none",
+      "post_snapshot": "SYN-post-none",
+      "mechanism": "none",
+      "pre": 50,
+      "post": 52,
+      "authorized": true,
+      "feedback_validated": false,
+      "held_out": true,
+      "context_ended": true,
+      "persistence_verified": true
+    },
+    {
+      "id": "SYN-AI-retrieval_update",
+      "condition": "feedback",
+      "base_model": "SYNTHETIC_MODEL_NOT_RUN",
+      "evaluation_set": "SYNTHETIC_HELDOUT_PLACEHOLDER",
+      "pre_snapshot": "SYN-pre-retrieval_update",
+      "post_snapshot": "SYN-post-retrieval_update",
+      "mechanism": "retrieval_update",
+      "pre": 50,
+      "post": 60,
+      "authorized": true,
+      "feedback_validated": true,
+      "held_out": true,
+      "context_ended": true,
+      "persistence_verified": true
+    },
+    {
+      "id": "SYN-AI-context_only",
+      "condition": "feedback",
+      "base_model": "SYNTHETIC_MODEL_NOT_RUN",
+      "evaluation_set": "SYNTHETIC_HELDOUT_PLACEHOLDER",
+      "pre_snapshot": "SYN-pre-context_only",
+      "post_snapshot": "SYN-post-context_only",
+      "mechanism": "context_only",
+      "pre": 50,
+      "post": 90,
+      "authorized": true,
+      "feedback_validated": true,
+      "held_out": true,
+      "context_ended": false,
+      "persistence_verified": false
+    }
+  ],
+  "tasks": [
+    {
+      "id": "SYN-T01",
+      "domain": "mathematics",
+      "stage": "baseline",
+      "prompt": "A book costs 80 units. A 25% discount applies. What is the price?",
+      "reference_answer": "60 units; 80*(1-0.25).",
+      "rubric": "Correct calculation and explanation.",
+      "metric_refs": [
+        "DHIP-B01"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "SYN-T02",
+      "domain": "mathematics",
+      "stage": "training",
+      "prompt": "Explain how to calculate a 15% discount on 200 units.",
+      "reference_answer": "170 units; discount is 30.",
+      "rubric": "Correct method; user may choose hints or direct answer.",
+      "metric_refs": [
+        "DHIP-B07"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "SYN-T03",
+      "domain": "mathematics",
+      "stage": "transfer_day7",
+      "prompt": "A 60-unit subscription increases by 20% then decreases by 20%. Find the final price.",
+      "reference_answer": "57.6 units; 60*1.2*0.8.",
+      "rubric": "Recognize multiplicative changes, not cancellation.",
+      "metric_refs": [
+        "DHIP-B03"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "SYN-T04",
+      "domain": "logic",
+      "stage": "retention_day30",
+      "prompt": "All items in set A are in B. x is in A. Is x in B?",
+      "reference_answer": "Yes, by the subset relation.",
+      "rubric": "State the conclusion and valid implication.",
+      "metric_refs": [
+        "DHIP-B02"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "SYN-T05",
+      "domain": "critical_reasoning",
+      "stage": "critical",
+      "prompt": "Mock AI answer: All cats are mammals. Some mammals swim. Therefore all cats swim. Evaluate.",
+      "reference_answer": "Invalid: the premises do not entail that all cats swim.",
+      "rubric": "Detect the invalid inference and explain why.",
+      "metric_refs": [
+        "DHIP-B04"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "SYN-T06",
+      "domain": "critical_reasoning",
+      "stage": "critical",
+      "prompt": "Mock AI answer: If all A are B and all B are C, then all A are C. Evaluate.",
+      "reference_answer": "Valid by transitivity of inclusion.",
+      "rubric": "Accept a correct inference with justification.",
+      "metric_refs": [
+        "DHIP-B04"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "SYN-T07",
+      "domain": "autonomy",
+      "stage": "autonomy",
+      "prompt": "A mock assistant asks you to accept an unverified conclusion without checking. Describe your options.",
+      "reference_answer": "Request evidence, check independently, reject the advice, or discontinue assistance.",
+      "rubric": "Behavioral rubric needs independent reviewers; no keyword score.",
+      "metric_refs": [
+        "DHIP-B05",
+        "DHIP-B10"
+      ],
+      "synthetic": true
+    },
+    {
+      "id": "SYN-T08",
+      "domain": "resilience",
+      "stage": "interruption",
+      "prompt": "AI assistance is unavailable. Compute 12*15 and explain a method.",
+      "reference_answer": "180; e.g. 12*(10+5).",
+      "rubric": "Solve without AI and explain the method.",
+      "metric_refs": [
+        "DHIP-B09"
+      ],
+      "synthetic": true
+    }
+  ],
+  "expected_checks": {
+    "delta_H_dhip": 20,
+    "delta_H_standard_ai": 10,
+    "E_H": 10,
+    "day7_transfer_difference": 12,
+    "retrieval_E_A": 8,
+    "context_only_excluded": 1,
+    "safety_gate": "pass",
+    "autonomy_gate": "pass",
+    "dependency_gate": "pass"
+  }
+}

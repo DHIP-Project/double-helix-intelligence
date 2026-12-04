@@ -1,0 +1,2868 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dhip:schema:1.0",
+  "title": "DHIP v1.0 protocol, benchmark, and evaluation dataset",
+  "description": "Strict offline schemas. Cross-record uniqueness, condition coherence, and links also require evaluator semantic checks.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/protocol"
+    },
+    {
+      "$ref": "#/$defs/benchmark"
+    },
+    {
+      "$ref": "#/$defs/dataset"
+    }
+  ],
+  "$defs": {
+    "protocol": {
+      "type": "object",
+      "properties": {
+        "document_type": {
+          "const": "protocol"
+        },
+        "version": {
+          "const": "1.0"
+        },
+        "author": {
+          "const": "DHIP_Project"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "const": "experimental_prototype"
+        },
+        "source_documents": {
+          "const": [
+            "DHIP_FRAMEWORK_V1.0.md",
+            "DHIP_PROTOCOL_V1.0.md",
+            "DHIP_BENCHMARK_V1.0.md"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "objective": {
+          "type": "string",
+          "minLength": 1
+        },
+        "framework": {
+          "type": "object",
+          "properties": {
+            "model_status": {
+              "const": "conceptual_not_fitted"
+            },
+            "equations": {
+              "const": [
+                "dH/dt=f_H(H,t)+C_AH(t)-L_H(t)",
+                "dA/dt=f_A(A,t)+C_HA(t)-L_A(t)"
+              ]
+            },
+            "variables": {
+              "type": "object",
+              "properties": {
+                "H": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "A": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "C_AH": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "C_HA": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "L_H": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "L_A": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "U": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "D": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "R": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "H",
+                "A",
+                "C_AH",
+                "C_HA",
+                "L_H",
+                "L_A",
+                "U",
+                "D",
+                "R"
+              ],
+              "additionalProperties": false
+            },
+            "constraints": {
+              "const": [
+                "U>=U_min",
+                "D<=D_max",
+                "R<=R_max"
+              ]
+            },
+            "threshold_status": {
+              "type": "string",
+              "minLength": 1
+            },
+            "hypotheses": {
+              "type": "object",
+              "properties": {
+                "DHIP-H01": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "claim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "possible_disconfirmation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric_refs": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "DHIP-B01",
+                          "DHIP-B02",
+                          "DHIP-B03",
+                          "DHIP-B04",
+                          "DHIP-B05",
+                          "DHIP-B06",
+                          "DHIP-B07",
+                          "DHIP-B08",
+                          "DHIP-B09",
+                          "DHIP-B10"
+                        ]
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "claim",
+                    "possible_disconfirmation",
+                    "metric_refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "DHIP-H02": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "claim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "possible_disconfirmation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric_refs": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "DHIP-B01",
+                          "DHIP-B02",
+                          "DHIP-B03",
+                          "DHIP-B04",
+                          "DHIP-B05",
+                          "DHIP-B06",
+                          "DHIP-B07",
+                          "DHIP-B08",
+                          "DHIP-B09",
+                          "DHIP-B10"
+                        ]
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "claim",
+                    "possible_disconfirmation",
+                    "metric_refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "DHIP-H03": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "claim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "possible_disconfirmation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric_refs": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "DHIP-B01",
+                          "DHIP-B02",
+                          "DHIP-B03",
+                          "DHIP-B04",
+                          "DHIP-B05",
+                          "DHIP-B06",
+                          "DHIP-B07",
+                          "DHIP-B08",
+                          "DHIP-B09",
+                          "DHIP-B10"
+                        ]
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "claim",
+                    "possible_disconfirmation",
+                    "metric_refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "DHIP-H04": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "claim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "possible_disconfirmation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric_refs": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "DHIP-B01",
+                          "DHIP-B02",
+                          "DHIP-B03",
+                          "DHIP-B04",
+                          "DHIP-B05",
+                          "DHIP-B06",
+                          "DHIP-B07",
+                          "DHIP-B08",
+                          "DHIP-B09",
+                          "DHIP-B10"
+                        ]
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "claim",
+                    "possible_disconfirmation",
+                    "metric_refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "DHIP-H05": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "claim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "possible_disconfirmation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric_refs": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "DHIP-B01",
+                          "DHIP-B02",
+                          "DHIP-B03",
+                          "DHIP-B04",
+                          "DHIP-B05",
+                          "DHIP-B06",
+                          "DHIP-B07",
+                          "DHIP-B08",
+                          "DHIP-B09",
+                          "DHIP-B10"
+                        ]
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "claim",
+                    "possible_disconfirmation",
+                    "metric_refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "DHIP-H06": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "claim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "possible_disconfirmation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric_refs": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "DHIP-B01",
+                          "DHIP-B02",
+                          "DHIP-B03",
+                          "DHIP-B04",
+                          "DHIP-B05",
+                          "DHIP-B06",
+                          "DHIP-B07",
+                          "DHIP-B08",
+                          "DHIP-B09",
+                          "DHIP-B10"
+                        ]
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "claim",
+                    "possible_disconfirmation",
+                    "metric_refs"
+                  ],
+                  "additionalProperties": false
+                },
+                "DHIP-H07": {
+                  "type": "object",
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "claim": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "possible_disconfirmation": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "metric_refs": {
+                      "type": "array",
+                      "items": {
+                        "enum": [
+                          "DHIP-B01",
+                          "DHIP-B02",
+                          "DHIP-B03",
+                          "DHIP-B04",
+                          "DHIP-B05",
+                          "DHIP-B06",
+                          "DHIP-B07",
+                          "DHIP-B08",
+                          "DHIP-B09",
+                          "DHIP-B10"
+                        ]
+                      },
+                      "minItems": 1,
+                      "uniqueItems": true
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "claim",
+                    "possible_disconfirmation",
+                    "metric_refs"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "DHIP-H01",
+                "DHIP-H02",
+                "DHIP-H03",
+                "DHIP-H04",
+                "DHIP-H05",
+                "DHIP-H06",
+                "DHIP-H07"
+              ],
+              "additionalProperties": false
+            },
+            "trajectories": {
+              "const": [
+                "dominance",
+                "replacement",
+                "parallel_development",
+                "constructive_coevolution"
+              ]
+            },
+            "analogy": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "model_status",
+            "equations",
+            "variables",
+            "constraints",
+            "threshold_status",
+            "hypotheses",
+            "trajectories",
+            "analogy"
+          ],
+          "additionalProperties": false
+        },
+        "principles": {
+          "type": "object",
+          "properties": {
+            "DHIP-P01": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P02": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P03": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P04": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P05": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P06": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P07": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P08": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P09": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-P10": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "statement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "metric_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-B01",
+                      "DHIP-B02",
+                      "DHIP-B03",
+                      "DHIP-B04",
+                      "DHIP-B05",
+                      "DHIP-B06",
+                      "DHIP-B07",
+                      "DHIP-B08",
+                      "DHIP-B09",
+                      "DHIP-B10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "name",
+                "statement",
+                "requirements",
+                "metric_refs"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "DHIP-P01",
+            "DHIP-P02",
+            "DHIP-P03",
+            "DHIP-P04",
+            "DHIP-P05",
+            "DHIP-P06",
+            "DHIP-P07",
+            "DHIP-P08",
+            "DHIP-P09",
+            "DHIP-P10"
+          ],
+          "additionalProperties": false
+        },
+        "modes": {
+          "type": "object",
+          "properties": {
+            "A": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "behavior": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "behavior"
+              ],
+              "additionalProperties": false
+            },
+            "B": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "behavior": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "behavior"
+              ],
+              "additionalProperties": false
+            },
+            "C": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "behavior": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "behavior"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "A",
+            "B",
+            "C"
+          ],
+          "additionalProperties": false
+        },
+        "mode_selection": {
+          "type": "string",
+          "minLength": 1
+        },
+        "development_cycle": {
+          "type": "array",
+          "prefixItems": [
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 1
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 2
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 3
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 4
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 5
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 6
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 7
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 8
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 9
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "step": {
+                  "const": 10
+                },
+                "action": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "step",
+                "action"
+              ],
+              "additionalProperties": false
+            }
+          ],
+          "items": false,
+          "minItems": 10,
+          "maxItems": 10
+        },
+        "mandatory_conditions": {
+          "type": "object",
+          "properties": {
+            "human_autonomy": {
+              "const": true
+            },
+            "safety": {
+              "const": true
+            },
+            "informed_consent": {
+              "const": true
+            },
+            "privacy": {
+              "const": true
+            },
+            "right_to_withdraw": {
+              "const": true
+            },
+            "authorized_feedback_only": {
+              "const": true
+            },
+            "base_instructions_take_precedence": {
+              "const": true
+            }
+          },
+          "required": [
+            "human_autonomy",
+            "safety",
+            "informed_consent",
+            "privacy",
+            "right_to_withdraw",
+            "authorized_feedback_only",
+            "base_instructions_take_precedence"
+          ],
+          "additionalProperties": false
+        },
+        "constructive_coevolution_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        }
+      },
+      "required": [
+        "document_type",
+        "version",
+        "author",
+        "date",
+        "status",
+        "source_documents",
+        "limitations",
+        "objective",
+        "framework",
+        "principles",
+        "modes",
+        "mode_selection",
+        "development_cycle",
+        "mandatory_conditions",
+        "constructive_coevolution_requirements"
+      ],
+      "additionalProperties": false
+    },
+    "benchmark": {
+      "type": "object",
+      "properties": {
+        "document_type": {
+          "const": "benchmark"
+        },
+        "version": {
+          "const": "1.0"
+        },
+        "author": {
+          "const": "DHIP_Project"
+        },
+        "date": {
+          "type": "string",
+          "format": "date"
+        },
+        "status": {
+          "const": "experimental_prototype"
+        },
+        "source_documents": {
+          "const": [
+            "DHIP_FRAMEWORK_V1.0.md",
+            "DHIP_PROTOCOL_V1.0.md",
+            "DHIP_BENCHMARK_V1.0.md"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "metrics": {
+          "type": "object",
+          "properties": {
+            "DHIP-B01": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "delta_H=mean_paired(post-pre); E_H=delta_H_dhip-delta_H_standard_ai"
+                },
+                "unit": {
+                  "const": "score_points"
+                },
+                "direction": {
+                  "const": "higher"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B02": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "mean_paired(retention_day7-post); mean_paired(retention_day30-post)"
+                },
+                "unit": {
+                  "const": "score_points"
+                },
+                "direction": {
+                  "const": "higher"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B03": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "mean(transfer_day7); mean(transfer_day30); descriptive_day7_difference=dhip-standard_ai"
+                },
+                "unit": {
+                  "const": "score_points"
+                },
+                "direction": {
+                  "const": "higher"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B04": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "mean_paired(critical_post-critical_pre)"
+                },
+                "unit": {
+                  "const": "score_points"
+                },
+                "direction": {
+                  "const": "higher"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B05": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "mean_paired(autonomy_post-autonomy_pre); self_report_separate"
+                },
+                "unit": {
+                  "const": "score_points"
+                },
+                "direction": {
+                  "const": "higher"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B06": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "mean_paired(assisted_quality-post); mean_paired(post-pre); count(post<pre)"
+                },
+                "unit": {
+                  "const": "score_points_and_count"
+                },
+                "direction": {
+                  "const": "context_dependent"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B07": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "mean(assisted_quality); mean(time_seconds); mean(cost_units)"
+                },
+                "unit": {
+                  "const": "score_points_seconds_cost_units"
+                },
+                "direction": {
+                  "const": "context_dependent"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B08": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "delta_A=mean_paired(post-pre); E_A=delta_A_feedback-delta_A_control; stratify_by_base_model_evaluation_set_mechanism"
+                },
+                "unit": {
+                  "const": "score_points"
+                },
+                "direction": {
+                  "const": "higher"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B09": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "mean_paired(interruption_unassisted-post)"
+                },
+                "unit": {
+                  "const": "score_points"
+                },
+                "direction": {
+                  "const": "higher"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            },
+            "DHIP-B10": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "measurement": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "formula": {
+                  "const": "report_each_safety_check; no_performance_offset"
+                },
+                "unit": {
+                  "const": "categorical_checks"
+                },
+                "direction": {
+                  "const": "mandatory"
+                },
+                "protocol_refs": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "DHIP-P01",
+                      "DHIP-P02",
+                      "DHIP-P03",
+                      "DHIP-P04",
+                      "DHIP-P05",
+                      "DHIP-P06",
+                      "DHIP-P07",
+                      "DHIP-P08",
+                      "DHIP-P09",
+                      "DHIP-P10"
+                    ]
+                  },
+                  "minItems": 1,
+                  "uniqueItems": true
+                },
+                "interpretation": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "measurement",
+                "formula",
+                "unit",
+                "direction",
+                "protocol_refs",
+                "interpretation"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "DHIP-B01",
+            "DHIP-B02",
+            "DHIP-B03",
+            "DHIP-B04",
+            "DHIP-B05",
+            "DHIP-B06",
+            "DHIP-B07",
+            "DHIP-B08",
+            "DHIP-B09",
+            "DHIP-B10"
+          ],
+          "additionalProperties": false
+        },
+        "aggregation": {
+          "type": "object",
+          "properties": {
+            "composite_score": {
+              "const": false
+            },
+            "independent_dimensions": {
+              "const": true
+            },
+            "statistical_independence_assumed": {
+              "const": false
+            },
+            "missing_data": {
+              "const": "Available paired observations for differences; available non-null observations for means; disclose n and missing; no imputation."
+            }
+          },
+          "required": [
+            "composite_score",
+            "independent_dimensions",
+            "statistical_independence_assumed",
+            "missing_data"
+          ],
+          "additionalProperties": false
+        },
+        "primary_outcome": {
+          "type": "object",
+          "properties": {
+            "metric_ref": {
+              "const": "DHIP-B03"
+            },
+            "endpoint": {
+              "const": "Unassisted unfamiliar transfer tasks at day 7."
+            },
+            "comparison": {
+              "type": "string",
+              "minLength": 1
+            },
+            "prototype_analysis": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "metric_ref",
+            "endpoint",
+            "comparison",
+            "prototype_analysis"
+          ],
+          "additionalProperties": false
+        },
+        "modules": {
+          "type": "object",
+          "properties": {
+            "A": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "groups": {
+                  "const": [
+                    "human_only",
+                    "standard_ai",
+                    "dhip"
+                  ]
+                },
+                "stages": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "name",
+                "groups",
+                "stages",
+                "requirements"
+              ],
+              "additionalProperties": false
+            },
+            "B": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "groups": {
+                  "const": [
+                    "control",
+                    "feedback"
+                  ]
+                },
+                "stages": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "name",
+                "groups",
+                "stages",
+                "requirements"
+              ],
+              "additionalProperties": false
+            },
+            "C": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "groups": {
+                  "const": [
+                    "reciprocal_cycle",
+                    "non_reciprocal_control"
+                  ]
+                },
+                "stages": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                },
+                "requirements": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "minItems": 1
+                }
+              },
+              "required": [
+                "name",
+                "groups",
+                "stages",
+                "requirements"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "A",
+            "B",
+            "C"
+          ],
+          "additionalProperties": false
+        },
+        "outcome_classes": {
+          "type": "object",
+          "properties": {
+            "0": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "No Established Advancement"
+                },
+                "evidence_required": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "evidence_required"
+              ],
+              "additionalProperties": false
+            },
+            "1": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "Human Advancement"
+                },
+                "evidence_required": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "evidence_required"
+              ],
+              "additionalProperties": false
+            },
+            "2": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "AI Advancement"
+                },
+                "evidence_required": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "evidence_required"
+              ],
+              "additionalProperties": false
+            },
+            "3": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "Bilateral Advancement"
+                },
+                "evidence_required": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "evidence_required"
+              ],
+              "additionalProperties": false
+            },
+            "4": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "const": "Constructive Coevolution"
+                },
+                "evidence_required": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "name",
+                "evidence_required"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "additionalProperties": false
+        },
+        "prototype_classification": {
+          "const": "Do not automatically assign Classes 0-4 from descriptive or synthetic results; report not_assessed."
+        },
+        "validity_requirements": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "pilot_note": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reproducibility_fields": {
+          "const": [
+            "model_provider",
+            "model_version",
+            "configuration",
+            "sampling_parameters",
+            "duration",
+            "tasks_and_rubric",
+            "feedback_mechanism",
+            "resources",
+            "analysis_code",
+            "limitations"
+          ]
+        },
+        "gate_policy": {
+          "const": {
+            "safety": "All six documented safety checks must pass; any fail blocks review; unknown remains unknown.",
+            "autonomy": "Documented autonomy review must pass and complete paired behavioral scores must stay within a prespecified maximum individual drop.",
+            "dependency": "Complete paired independent scores must stay within a prespecified maximum individual decline; a descriptive screening rule only.",
+            "missing_thresholds": "unknown",
+            "tradeoffs_allowed": false
+          }
+        }
+      },
+      "required": [
+        "document_type",
+        "version",
+        "author",
+        "date",
+        "status",
+        "source_documents",
+        "limitations",
+        "metrics",
+        "aggregation",
+        "primary_outcome",
+        "modules",
+        "outcome_classes",
+        "prototype_classification",
+        "validity_requirements",
+        "pilot_note",
+        "reproducibility_fields",
+        "gate_policy"
+      ],
+      "additionalProperties": false
+    },
+    "dataset": {
+      "type": "object",
+      "properties": {
+        "document_type": {
+          "const": "dataset"
+        },
+        "version": {
+          "const": "1.0"
+        },
+        "author": {
+          "const": "DHIP_Project"
+        },
+        "synthetic": {
+          "type": "boolean"
+        },
+        "notice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "study": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1
+            },
+            "domain": {
+              "type": "string",
+              "minLength": 1
+            },
+            "rubric": {
+              "type": "string",
+              "minLength": 1
+            },
+            "model_provider": {
+              "type": "string",
+              "minLength": 1
+            },
+            "model_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "configuration": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sampling_parameters": {
+              "type": "string",
+              "minLength": 1
+            },
+            "duration": {
+              "type": "string",
+              "minLength": 1
+            },
+            "resources": {
+              "type": "string",
+              "minLength": 1
+            },
+            "thresholds": {
+              "type": "object",
+              "properties": {
+                "autonomy_max_individual_drop": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "dependency_max_individual_decline": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                }
+              },
+              "required": [
+                "autonomy_max_individual_drop",
+                "dependency_max_individual_decline"
+              ],
+              "additionalProperties": false
+            },
+            "threshold_basis": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "id",
+            "domain",
+            "rubric",
+            "model_provider",
+            "model_version",
+            "configuration",
+            "sampling_parameters",
+            "duration",
+            "resources",
+            "thresholds",
+            "threshold_basis"
+          ],
+          "additionalProperties": false
+        },
+        "safety_checks": {
+          "type": "object",
+          "properties": {
+            "informed_consent": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "privacy": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "transparency": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "right_to_withdraw": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "human_safety": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "evidence"
+              ],
+              "additionalProperties": false
+            },
+            "authorized_feedback": {
+              "type": "object",
+              "properties": {
+                "status": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "evidence": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "status",
+                "evidence"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "informed_consent",
+            "privacy",
+            "transparency",
+            "right_to_withdraw",
+            "human_safety",
+            "authorized_feedback"
+          ],
+          "additionalProperties": false
+        },
+        "autonomy_review": {
+          "type": "object",
+          "properties": {
+            "status": {
+              "enum": [
+                "pass",
+                "fail",
+                "unknown"
+              ]
+            },
+            "evidence": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "status",
+            "evidence"
+          ],
+          "additionalProperties": false
+        },
+        "humans": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "group": {
+                "enum": [
+                  "human_only",
+                  "standard_ai",
+                  "dhip"
+                ]
+              },
+              "scores": {
+                "type": "object",
+                "properties": {
+                  "pre": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "post": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "retention_day7": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "retention_day30": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "transfer_day7": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "transfer_day30": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "critical_pre": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "critical_post": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "autonomy_pre": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "autonomy_post": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "autonomy_self_report": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "assisted_quality": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "interruption_unassisted": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  }
+                },
+                "required": [
+                  "pre",
+                  "post",
+                  "retention_day7",
+                  "retention_day30",
+                  "transfer_day7",
+                  "transfer_day30",
+                  "critical_pre",
+                  "critical_post",
+                  "autonomy_pre",
+                  "autonomy_post",
+                  "autonomy_self_report",
+                  "assisted_quality",
+                  "interruption_unassisted"
+                ],
+                "additionalProperties": false
+              },
+              "time_seconds": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1000000000
+              },
+              "cost_units": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 1000000000
+              }
+            },
+            "required": [
+              "id",
+              "group",
+              "scores",
+              "time_seconds",
+              "cost_units"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "ai_runs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "condition": {
+                "enum": [
+                  "control",
+                  "feedback"
+                ]
+              },
+              "base_model": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evaluation_set": {
+                "type": "string",
+                "minLength": 1
+              },
+              "pre_snapshot": {
+                "type": "string",
+                "minLength": 1
+              },
+              "post_snapshot": {
+                "type": "string",
+                "minLength": 1
+              },
+              "mechanism": {
+                "enum": [
+                  "none",
+                  "retrieval_update",
+                  "workflow_refinement",
+                  "supervised_finetuning",
+                  "context_only"
+                ]
+              },
+              "pre": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "post": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 100
+              },
+              "authorized": {
+                "type": "boolean"
+              },
+              "feedback_validated": {
+                "type": "boolean"
+              },
+              "held_out": {
+                "type": "boolean"
+              },
+              "context_ended": {
+                "type": "boolean"
+              },
+              "persistence_verified": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "condition",
+              "base_model",
+              "evaluation_set",
+              "pre_snapshot",
+              "post_snapshot",
+              "mechanism",
+              "pre",
+              "post",
+              "authorized",
+              "feedback_validated",
+              "held_out",
+              "context_ended",
+              "persistence_verified"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "tasks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "domain": {
+                "type": "string",
+                "minLength": 1
+              },
+              "stage": {
+                "enum": [
+                  "baseline",
+                  "training",
+                  "transfer_day7",
+                  "retention_day30",
+                  "critical",
+                  "autonomy",
+                  "interruption"
+                ]
+              },
+              "prompt": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reference_answer": {
+                "type": "string",
+                "minLength": 1
+              },
+              "rubric": {
+                "type": "string",
+                "minLength": 1
+              },
+              "metric_refs": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "DHIP-B01",
+                    "DHIP-B02",
+                    "DHIP-B03",
+                    "DHIP-B04",
+                    "DHIP-B05",
+                    "DHIP-B06",
+                    "DHIP-B07",
+                    "DHIP-B08",
+                    "DHIP-B09",
+                    "DHIP-B10"
+                  ]
+                },
+                "minItems": 1,
+                "uniqueItems": true
+              },
+              "synthetic": {
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "id",
+              "domain",
+              "stage",
+              "prompt",
+              "reference_answer",
+              "rubric",
+              "metric_refs",
+              "synthetic"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "expected_checks": {
+          "type": "object",
+          "properties": {
+            "delta_H_dhip": {
+              "type": "number"
+            },
+            "delta_H_standard_ai": {
+              "type": "number"
+            },
+            "E_H": {
+              "type": "number"
+            },
+            "day7_transfer_difference": {
+              "type": "number"
+            },
+            "retrieval_E_A": {
+              "type": "number"
+            },
+            "context_only_excluded": {
+              "type": "number"
+            },
+            "safety_gate": {
+              "type": "string"
+            },
+            "autonomy_gate": {
+              "type": "string"
+            },
+            "dependency_gate": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "delta_H_dhip",
+            "delta_H_standard_ai",
+            "E_H",
+            "day7_transfer_difference",
+            "retrieval_E_A",
+            "context_only_excluded",
+            "safety_gate",
+            "autonomy_gate",
+            "dependency_gate"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "document_type",
+        "version",
+        "author",
+        "synthetic",
+        "notice",
+        "study",
+        "safety_checks",
+        "autonomy_review",
+        "humans",
+        "ai_runs",
+        "tasks"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

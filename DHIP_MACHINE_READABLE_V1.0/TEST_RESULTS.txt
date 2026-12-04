@@ -14,8 +14,11 @@ test_incoherent_persistence_rejected (test_dhip.DHIPTests.test_incoherent_persis
 test_invalid_metric_reference (test_dhip.DHIPTests.test_invalid_metric_reference) ... ok
 test_invalid_values_rejected (test_dhip.DHIPTests.test_invalid_values_rejected) ... ok
 test_mandatory_safeguard_cannot_be_disabled (test_dhip.DHIPTests.test_mandatory_safeguard_cannot_be_disabled) ... ok
+test_missing_ai_runs_blocks_pass (test_dhip.DHIPTests.test_missing_ai_runs_blocks_pass) ... ok
 test_missing_autonomy_unknown (test_dhip.DHIPTests.test_missing_autonomy_unknown) ... ok
 test_missing_control (test_dhip.DHIPTests.test_missing_control) ... ok
+test_missing_day7_transfer_blocks_pass (test_dhip.DHIPTests.test_missing_day7_transfer_blocks_pass) ... ok
+test_missing_human_group_blocks_pass (test_dhip.DHIPTests.test_missing_human_group_blocks_pass) ... ok
 test_missing_scores_not_zero (test_dhip.DHIPTests.test_missing_scores_not_zero) ... ok
 test_missing_thresholds (test_dhip.DHIPTests.test_missing_thresholds) ... ok
 test_no_pooling_unmatched_models (test_dhip.DHIPTests.test_no_pooling_unmatched_models) ... ok
@@ -29,6 +32,6 @@ test_unknown_field_rejected (test_dhip.DHIPTests.test_unknown_field_rejected) ..
 test_unknown_safety_remains_unknown (test_dhip.DHIPTests.test_unknown_safety_remains_unknown) ... ok
 
 ----------------------------------------------------------------------
-Ran 29 tests in 4.939s
+Ran 32 tests in 2.065s
 
 OK

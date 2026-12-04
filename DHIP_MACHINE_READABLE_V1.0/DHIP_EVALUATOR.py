@@ -193,7 +193,19 @@ def evaluate(dataset):
     dependency = decline_gate(dataset['humans'], 'pre', 'post', thresholds['dependency_max_individual_decline'])
     metrics['DHIP-B10'] = {'checks': dataset['safety_checks'], 'gate': safety_status, 'unauthorized_ai_run_ids': [r['id'] for r in dataset['ai_runs'] if not r['authorized']], 'note': 'These are supplied review records, not an automated audit of behavior or consent.'}
     safety = {'status': safety_status, 'meaning': 'Supplied documented checks; not independently verified by this program.'}
-    gates = {'safety': safety, 'autonomy': autonomy, 'dependency': dependency}
+    missing_groups = [g for g in GROUPS if not groups[g]]
+    missing_primary = [g for g in GROUPS if gains[g]['n'] == 0 or transfer[g]['transfer_day7']['n'] == 0]
+    comparable_ai = any(record['E_A'] is not None
+                        for stratum in metrics['DHIP-B08']['strata']
+                        for record in stratum['feedback_by_mechanism'].values())
+    completeness = {
+        'status': 'unknown' if missing_groups or missing_primary or not comparable_ai else 'pass',
+        'missing_human_groups': missing_groups,
+        'groups_without_primary_observations': missing_primary,
+        'comparable_persistent_ai_comparison': comparable_ai,
+        'meaning': 'Minimum descriptive coverage only; not sufficient sample size or confirmatory validity.'
+    }
+    gates = {'safety': safety, 'autonomy': autonomy, 'dependency': dependency, 'completeness': completeness}
     overall = combine_checks([gate['status'] for gate in gates.values()])
     return {
         'document_type': 'evaluation_report', 'version': '1.0', 'author': 'DHIP_Project', 'study_id': dataset['study']['id'],

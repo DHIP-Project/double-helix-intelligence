@@ -47,3 +47,11 @@ VALID: schema, protocol, benchmark, dataset, and semantic checks.
 эффективность инструкции на моделях, статистическую значимость или причинную связь.
 Классы 0–4 не назначены, коэволюция не доказана, общего рейтинга нет.
 GitHub не подключался; публикация не выполнялась.
+
+## Public privacy and coverage patch
+
+- Rechecked on Python 3.13.5 with jsonschema 4.26.0. The original environment above is historical.
+- Removed internal conversation references and renamed provenance notes to PUBLIC_PROVENANCE.md.
+- Added a minimum data-coverage gate and three regression tests; strengthened the missing-control test.
+- All 32 tests passed; synthetic example regenerated. No change to scientific conclusions or the v1.0 input schema.
+- This is a local patch; repository state and history cleanup are separate.

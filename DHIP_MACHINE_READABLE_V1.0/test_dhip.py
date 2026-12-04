@@ -106,6 +106,26 @@ class DHIPTests(unittest.TestCase):
         self.data['ai_runs'] = [r for r in self.data['ai_runs'] if r['condition'] == 'feedback']
         r = dhip.evaluate(self.data)
         self.assertIsNone(r['metrics']['DHIP-B08']['strata'][0]['feedback_by_mechanism']['retrieval_update']['E_A'])
+        self.assertEqual(r['screening_status'], 'unknown')
+
+    def test_missing_human_group_blocks_pass(self):
+        self.data['humans'] = [r for r in self.data['humans'] if r['group'] != 'human_only']
+        r = dhip.evaluate(self.data)
+        self.assertEqual(r['gates']['completeness']['status'], 'unknown')
+        self.assertEqual(r['screening_status'], 'unknown')
+
+    def test_missing_ai_runs_blocks_pass(self):
+        self.data['ai_runs'] = []
+        r = dhip.evaluate(self.data)
+        self.assertEqual(r['gates']['completeness']['status'], 'unknown')
+        self.assertEqual(r['screening_status'], 'unknown')
+
+    def test_missing_day7_transfer_blocks_pass(self):
+        for row in self.data['humans']:
+            if row['group'] == 'dhip':
+                row['scores']['transfer_day7'] = None
+        r = dhip.evaluate(self.data)
+        self.assertEqual(r['screening_status'], 'unknown')
 
     def test_no_pooling_unmatched_models(self):
         self.data['ai_runs'][1]['base_model'] = 'DIFFERENT_SYNTHETIC_MODEL'

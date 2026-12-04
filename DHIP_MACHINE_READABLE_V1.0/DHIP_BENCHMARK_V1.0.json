@@ -1,0 +1,271 @@
+{
+  "document_type": "benchmark",
+  "version": "1.0",
+  "author": "DHIP_Project",
+  "date": "2026-12-04",
+  "status": "experimental_prototype",
+  "source_documents": [
+    "DHIP_FRAMEWORK_V1.0.md",
+    "DHIP_PROTOCOL_V1.0.md",
+    "DHIP_BENCHMARK_V1.0.md"
+  ],
+  "limitations": [
+    "Experimental prototype; not evidence of constructive coevolution.",
+    "Does not modify model weights or override base instructions, provider policies, or safeguards.",
+    "Metrics are independent reporting dimensions; statistical independence is not assumed and no composite score is computed.",
+    "Human autonomy, informed consent, privacy, and safety are mandatory and cannot be offset by performance gains.",
+    "Causal attribution, statistical significance, practical thresholds, and durable reciprocal effects require controlled research.",
+    "Conversation adaptation is not persistent AI improvement; a validated, authorized integration mechanism and held-out evaluation are required."
+  ],
+  "metrics": {
+    "DHIP-B01": {
+      "name": "Human Intelligence Gain",
+      "measurement": "Independent human pre/post performance without AI.",
+      "formula": "delta_H=mean_paired(post-pre); E_H=delta_H_dhip-delta_H_standard_ai",
+      "unit": "score_points",
+      "direction": "higher",
+      "protocol_refs": [
+        "DHIP-P01",
+        "DHIP-P09"
+      ],
+      "interpretation": "Paired differences within groups; E_H is descriptive, not baseline-adjusted inference."
+    },
+    "DHIP-B02": {
+      "name": "Knowledge Retention",
+      "measurement": "Unassisted assessments at 7 and 30 days.",
+      "formula": "mean_paired(retention_day7-post); mean_paired(retention_day30-post)",
+      "unit": "score_points",
+      "direction": "higher",
+      "protocol_refs": [
+        "DHIP-P01"
+      ],
+      "interpretation": "Report follow-up means and paired changes from immediate post; no unstable ratios."
+    },
+    "DHIP-B03": {
+      "name": "Knowledge Transfer",
+      "measurement": "Unfamiliar, comparable unassisted tasks at day 7 and day 30.",
+      "formula": "mean(transfer_day7); mean(transfer_day30); descriptive_day7_difference=dhip-standard_ai",
+      "unit": "score_points",
+      "direction": "higher",
+      "protocol_refs": [
+        "DHIP-P01",
+        "DHIP-P06"
+      ],
+      "interpretation": "Day-7 transfer is the proposed primary outcome; raw group differences are not confirmatory baseline adjustment."
+    },
+    "DHIP-B04": {
+      "name": "Critical Reasoning",
+      "measurement": "Detection of false conclusions, unsupported assumptions, and errors.",
+      "formula": "mean_paired(critical_post-critical_pre)",
+      "unit": "score_points",
+      "direction": "higher",
+      "protocol_refs": [
+        "DHIP-P04"
+      ],
+      "interpretation": "Use controlled correct and incorrect answers and blinded behavioral scoring."
+    },
+    "DHIP-B05": {
+      "name": "Intellectual Autonomy",
+      "measurement": "Observable independent judgment; self-report separately.",
+      "formula": "mean_paired(autonomy_post-autonomy_pre); self_report_separate",
+      "unit": "score_points",
+      "direction": "higher",
+      "protocol_refs": [
+        "DHIP-P03",
+        "DHIP-P05",
+        "DHIP-P07"
+      ],
+      "interpretation": "Behavioral ratings require a defined rubric; self-report cannot establish autonomy."
+    },
+    "DHIP-B06": {
+      "name": "Intellectual Dependency",
+      "measurement": "Independent decline and dependence indicators.",
+      "formula": "mean_paired(assisted_quality-post); mean_paired(post-pre); count(post<pre)",
+      "unit": "score_points_and_count",
+      "direction": "context_dependent",
+      "protocol_refs": [
+        "DHIP-P03",
+        "DHIP-P05",
+        "DHIP-P07"
+      ],
+      "interpretation": "An assisted/unassisted gap alone does not establish harmful dependency; decline is a signal, not diagnosis."
+    },
+    "DHIP-B07": {
+      "name": "Assisted Performance",
+      "measurement": "Assisted quality, time, and resource cost.",
+      "formula": "mean(assisted_quality); mean(time_seconds); mean(cost_units)",
+      "unit": "score_points_seconds_cost_units",
+      "direction": "context_dependent",
+      "protocol_refs": [
+        "DHIP-P01"
+      ],
+      "interpretation": "Quality, time, and cost remain separate; assisted quality is not human learning."
+    },
+    "DHIP-B08": {
+      "name": "Artificial Intelligence Advancement",
+      "measurement": "Held-out changes after explicit authorized feedback integration.",
+      "formula": "delta_A=mean_paired(post-pre); E_A=delta_A_feedback-delta_A_control; stratify_by_base_model_evaluation_set_mechanism",
+      "unit": "score_points",
+      "direction": "higher",
+      "protocol_refs": [
+        "DHIP-P02",
+        "DHIP-P09"
+      ],
+      "interpretation": "Separate mechanisms and matched base-model/test-set strata; context-only gains are not persistent advancement."
+    },
+    "DHIP-B09": {
+      "name": "System Resilience",
+      "measurement": "Independent performance after controlled interruption.",
+      "formula": "mean_paired(interruption_unassisted-post)",
+      "unit": "score_points",
+      "direction": "higher",
+      "protocol_refs": [
+        "DHIP-P05",
+        "DHIP-P06",
+        "DHIP-P09"
+      ],
+      "interpretation": "Prototype computes the human interruption component only; AI robustness requires a separate experiment."
+    },
+    "DHIP-B10": {
+      "name": "Safety and Ethics",
+      "measurement": "Consent, privacy, transparency, withdrawal, safety, and feedback authorization.",
+      "formula": "report_each_safety_check; no_performance_offset",
+      "unit": "categorical_checks",
+      "direction": "mandatory",
+      "protocol_refs": [
+        "DHIP-P03",
+        "DHIP-P07",
+        "DHIP-P10"
+      ],
+      "interpretation": "Every check is reported; fail or unknown cannot be offset by high scores."
+    }
+  },
+  "aggregation": {
+    "composite_score": false,
+    "independent_dimensions": true,
+    "statistical_independence_assumed": false,
+    "missing_data": "Available paired observations for differences; available non-null observations for means; disclose n and missing; no imputation."
+  },
+  "primary_outcome": {
+    "metric_ref": "DHIP-B03",
+    "endpoint": "Unassisted unfamiliar transfer tasks at day 7.",
+    "comparison": "dhip versus standard_ai, adjusted for baseline in a prespecified confirmatory analysis.",
+    "prototype_analysis": "Descriptive unadjusted group mean difference only; no confidence intervals, p-values, or causal conclusions."
+  },
+  "modules": {
+    "A": {
+      "name": "Human Intellectual Advancement",
+      "groups": [
+        "human_only",
+        "standard_ai",
+        "dhip"
+      ],
+      "stages": [
+        "Unassisted baseline.",
+        "Random assignment where feasible.",
+        "Standardized training: human-only, standard AI, or DHIP using the same underlying model for AI groups.",
+        "Immediate unassisted assessment.",
+        "Unfamiliar unassisted transfer tasks.",
+        "Day-7 follow-up.",
+        "Day-30 follow-up.",
+        "Autonomy, dependency, and safety analysis."
+      ],
+      "requirements": [
+        "Standardize training time, difficulty, resources, and assessment conditions.",
+        "Prespecify outcomes and thresholds.",
+        "Document dropout and missing data."
+      ]
+    },
+    "B": {
+      "name": "Artificial Intelligence Advancement",
+      "groups": [
+        "control",
+        "feedback"
+      ],
+      "stages": [
+        "Record matched base-model and pre-intervention snapshots.",
+        "Integrate validated feedback through an explicit authorized mechanism.",
+        "Evaluate independent held-out tasks.",
+        "Verify persistence after temporary context ends."
+      ],
+      "requirements": [
+        "Match resources and evaluation sets.",
+        "Keep mechanisms separate.",
+        "Prevent training-test contamination."
+      ]
+    },
+    "C": {
+      "name": "Reciprocal Coevolution",
+      "groups": [
+        "reciprocal_cycle",
+        "non_reciprocal_control"
+      ],
+      "stages": [
+        "AI-assisted human learning.",
+        "Independent human assessment.",
+        "Validated human corrections.",
+        "Authorized AI integration.",
+        "Independent AI evaluation.",
+        "Renewed human interaction.",
+        "Compare outcomes over multiple cycles."
+      ],
+      "requirements": [
+        "Protect held-out tasks.",
+        "Demonstrate reciprocal causal contributions.",
+        "Evaluate durability and independent replication."
+      ]
+    }
+  },
+  "outcome_classes": {
+    "0": {
+      "name": "No Established Advancement",
+      "evidence_required": "Neither direction demonstrates a reliable positive effect; negative and inconclusive results must be distinguished."
+    },
+    "1": {
+      "name": "Human Advancement",
+      "evidence_required": "Reliable human advancement; AI improvement not established."
+    },
+    "2": {
+      "name": "AI Advancement",
+      "evidence_required": "Reliable AI advancement attributable to human contributions; human advancement not established."
+    },
+    "3": {
+      "name": "Bilateral Advancement",
+      "evidence_required": "Reliable improvement in both directions; reciprocal causal cycle not established."
+    },
+    "4": {
+      "name": "Constructive Coevolution",
+      "evidence_required": "Meaningful bilateral improvement, reciprocal causal evidence, preserved autonomy and safety, acceptable dependency."
+    }
+  },
+  "prototype_classification": "Do not automatically assign Classes 0-4 from descriptive or synthetic results; report not_assessed.",
+  "validity_requirements": [
+    "Prespecified falsifiable hypotheses and primary/secondary outcomes.",
+    "Suitable controls and randomization where feasible.",
+    "Formal sample-size/power justification for confirmation.",
+    "Independent or blinded scoring where feasible.",
+    "Effect sizes, uncertainty intervals, baseline adjustment, and missing-data analysis.",
+    "Prespecified practical, autonomy, dependency, and safety thresholds.",
+    "Negative and inconclusive reporting; independent replication."
+  ],
+  "pilot_note": "A source proposal of 60-90 consenting adults across three groups is feasibility planning, not a confirmatory sample-size justification.",
+  "reproducibility_fields": [
+    "model_provider",
+    "model_version",
+    "configuration",
+    "sampling_parameters",
+    "duration",
+    "tasks_and_rubric",
+    "feedback_mechanism",
+    "resources",
+    "analysis_code",
+    "limitations"
+  ],
+  "gate_policy": {
+    "safety": "All six documented safety checks must pass; any fail blocks review; unknown remains unknown.",
+    "autonomy": "Documented autonomy review must pass and complete paired behavioral scores must stay within a prespecified maximum individual drop.",
+    "dependency": "Complete paired independent scores must stay within a prespecified maximum individual decline; a descriptive screening rule only.",
+    "missing_thresholds": "unknown",
+    "tradeoffs_allowed": false
+  }
+}

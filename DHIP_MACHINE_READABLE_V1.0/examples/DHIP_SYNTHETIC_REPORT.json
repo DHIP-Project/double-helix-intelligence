@@ -554,6 +554,13 @@
         "max_individual_drop": 0
       },
       "meaning": "Descriptive screening only; not a validated safety or clinical determination."
+    },
+    "completeness": {
+      "status": "pass",
+      "missing_human_groups": [],
+      "groups_without_primary_observations": [],
+      "comparable_persistent_ai_comparison": true,
+      "meaning": "Minimum descriptive coverage only; not sufficient sample size or confirmatory validity."
     }
   },
   "screening_status": "pass",

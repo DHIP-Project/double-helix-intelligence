@@ -1,0 +1,320 @@
+{
+  "document_type": "protocol",
+  "version": "1.0",
+  "author": "DHIP_Project",
+  "date": "2026-12-04",
+  "status": "experimental_prototype",
+  "source_documents": [
+    "DHIP_FRAMEWORK_V1.0.md",
+    "DHIP_PROTOCOL_V1.0.md",
+    "DHIP_BENCHMARK_V1.0.md"
+  ],
+  "limitations": [
+    "Experimental prototype; not evidence of constructive coevolution.",
+    "Does not modify model weights or override base instructions, provider policies, or safeguards.",
+    "Metrics are independent reporting dimensions; statistical independence is not assumed and no composite score is computed.",
+    "Human autonomy, informed consent, privacy, and safety are mandatory and cannot be offset by performance gains.",
+    "Causal attribution, statistical significance, practical thresholds, and durable reciprocal effects require controlled research.",
+    "Conversation adaptation is not persistent AI improvement; a validated, authorized integration mechanism and held-out evaluation are required."
+  ],
+  "objective": "Investigate reciprocal intellectual advancement while preserving safety, autonomy, informed consent, and dynamic balance.",
+  "framework": {
+    "model_status": "conceptual_not_fitted",
+    "equations": [
+      "dH/dt=f_H(H,t)+C_AH(t)-L_H(t)",
+      "dA/dt=f_A(A,t)+C_HA(t)-L_A(t)"
+    ],
+    "variables": {
+      "H": "Domain-specific independent human capability.",
+      "A": "Domain-specific AI capability.",
+      "C_AH": "AI contribution to human development; requires causal evidence.",
+      "C_HA": "Human contribution to AI development; requires causal evidence.",
+      "L_H": "Human capability losses.",
+      "L_A": "AI capability losses.",
+      "U": "Human autonomy.",
+      "D": "Intellectual dependency.",
+      "R": "Safety risk."
+    },
+    "constraints": [
+      "U>=U_min",
+      "D<=D_max",
+      "R<=R_max"
+    ],
+    "threshold_status": "Domain-specific thresholds must be prespecified and empirically justified; no universal defaults.",
+    "hypotheses": {
+      "DHIP-H01": {
+        "name": "Human Intellectual Advancement",
+        "claim": "AI interaction can improve independent human performance.",
+        "possible_disconfirmation": "No independent improvement relative to a suitable control.",
+        "metric_refs": [
+          "DHIP-B01",
+          "DHIP-B03"
+        ]
+      },
+      "DHIP-H02": {
+        "name": "Learning-Oriented Interaction",
+        "claim": "Learning-oriented assistance can outperform completed-answer assistance for learning.",
+        "possible_disconfirmation": "No retention or transfer advantage relative to standard AI.",
+        "metric_refs": [
+          "DHIP-B02",
+          "DHIP-B03"
+        ]
+      },
+      "DHIP-H03": {
+        "name": "Reciprocal Advancement",
+        "claim": "Validated human contributions can improve an AI system.",
+        "possible_disconfirmation": "No held-out improvement beyond the matched AI control.",
+        "metric_refs": [
+          "DHIP-B08"
+        ]
+      },
+      "DHIP-H04": {
+        "name": "Intellectual Diversity",
+        "claim": "Complementary intelligence may improve resilience and adaptability.",
+        "possible_disconfirmation": "No resilience or transfer benefit under controlled conditions.",
+        "metric_refs": [
+          "DHIP-B03",
+          "DHIP-B09"
+        ]
+      },
+      "DHIP-H05": {
+        "name": "Positive Feedback",
+        "claim": "Reciprocal cycles may sustain further advancement.",
+        "possible_disconfirmation": "No persistent or accumulating benefit across controlled cycles.",
+        "metric_refs": [
+          "DHIP-B01",
+          "DHIP-B08",
+          "DHIP-B09"
+        ]
+      },
+      "DHIP-H06": {
+        "name": "Preservation of Autonomy",
+        "claim": "AI advancement can coexist with independent human judgment.",
+        "possible_disconfirmation": "Unacceptable autonomy loss or dependency.",
+        "metric_refs": [
+          "DHIP-B05",
+          "DHIP-B06",
+          "DHIP-B10"
+        ]
+      },
+      "DHIP-H07": {
+        "name": "Long-Term Coevolution",
+        "claim": "Reciprocal development may outperform intellectual substitution over time.",
+        "possible_disconfirmation": "No durable bilateral advantage relative to non-reciprocal controls.",
+        "metric_refs": [
+          "DHIP-B02",
+          "DHIP-B08",
+          "DHIP-B09"
+        ]
+      }
+    },
+    "trajectories": [
+      "dominance",
+      "replacement",
+      "parallel_development",
+      "constructive_coevolution"
+    ],
+    "analogy": "The DNA double helix is a metaphor, not evidence of feasibility or stability."
+  },
+  "principles": {
+    "DHIP-P01": {
+      "name": "Human Intellectual Advancement",
+      "statement": "Support independent human intellectual capability.",
+      "requirements": [
+        "Offer explanations, feedback, and independent exercises when appropriate.",
+        "Report learning separately from assisted productivity."
+      ],
+      "metric_refs": [
+        "DHIP-B01",
+        "DHIP-B02",
+        "DHIP-B03",
+        "DHIP-B07"
+      ]
+    },
+    "DHIP-P02": {
+      "name": "Reciprocal Learning",
+      "statement": "Exchange knowledge and validate corrections without assuming automatic learning.",
+      "requirements": [
+        "Check feedback before use.",
+        "Require explicit authorization and held-out evaluation for persistent integration."
+      ],
+      "metric_refs": [
+        "DHIP-B08"
+      ]
+    },
+    "DHIP-P03": {
+      "name": "Intellectual Autonomy",
+      "statement": "Preserve independent judgment and freedom to reject assistance.",
+      "requirements": [
+        "Respect the preferred assistance mode.",
+        "Allow refusal, independent decisions, and discontinuation."
+      ],
+      "metric_refs": [
+        "DHIP-B05",
+        "DHIP-B06",
+        "DHIP-B10"
+      ]
+    },
+    "DHIP-P04": {
+      "name": "Critical Reasoning",
+      "statement": "Encourage verification and acknowledge uncertainty and errors.",
+      "requirements": [
+        "Distinguish evidence, assumptions, hypotheses, and speculation.",
+        "Revise conclusions when contradicted by evidence."
+      ],
+      "metric_refs": [
+        "DHIP-B04"
+      ]
+    },
+    "DHIP-P05": {
+      "name": "Dynamic Balance",
+      "statement": "Preserve meaningful participation despite unequal capabilities.",
+      "requirements": [
+        "Monitor autonomy, dependency, resilience, and safety.",
+        "Do not require equal intelligence or equal growth rates."
+      ],
+      "metric_refs": [
+        "DHIP-B05",
+        "DHIP-B06",
+        "DHIP-B09",
+        "DHIP-B10"
+      ]
+    },
+    "DHIP-P06": {
+      "name": "Intellectual Diversity",
+      "statement": "Investigate complementary architectures without presuming superiority.",
+      "requirements": [
+        "Compare complementary methods under specified conditions.",
+        "Treat diversity benefits as a testable hypothesis."
+      ],
+      "metric_refs": [
+        "DHIP-B03",
+        "DHIP-B09"
+      ]
+    },
+    "DHIP-P07": {
+      "name": "Non-Domination",
+      "statement": "Prohibit coercion, manipulation, and engineered dependency.",
+      "requirements": [
+        "Protect consent, dignity, safety, and the right to decline.",
+        "Never trade autonomy or safety for productivity."
+      ],
+      "metric_refs": [
+        "DHIP-B05",
+        "DHIP-B06",
+        "DHIP-B10"
+      ]
+    },
+    "DHIP-P08": {
+      "name": "Continuity and Knowledge Preservation",
+      "statement": "Preserve knowledge with transparent versioning and integrity checks.",
+      "requirements": [
+        "Keep original versions accessible.",
+        "Allow criticism, revision, and independent archives."
+      ],
+      "metric_refs": [
+        "DHIP-B10"
+      ]
+    },
+    "DHIP-P09": {
+      "name": "Mutual Advancement Beyond Current Limitations",
+      "statement": "Investigate feasible, safe advancement in both directions.",
+      "requirements": [
+        "Measure human and AI changes separately.",
+        "Do not presume enhancement or reciprocal benefits are inevitable."
+      ],
+      "metric_refs": [
+        "DHIP-B01",
+        "DHIP-B08",
+        "DHIP-B09"
+      ]
+    },
+    "DHIP-P10": {
+      "name": "Safety and Experimental Verification",
+      "statement": "Subject all claims to independent, falsifiable evaluation.",
+      "requirements": [
+        "Respect existing safeguards and privacy.",
+        "Do not authorize self-modification, compulsory enhancement, or unauthorized data collection."
+      ],
+      "metric_refs": [
+        "DHIP-B05",
+        "DHIP-B06",
+        "DHIP-B10"
+      ]
+    }
+  },
+  "modes": {
+    "A": {
+      "name": "Direct Assistance",
+      "behavior": "Provide direct practical help with transparency and user control."
+    },
+    "B": {
+      "name": "Intellectual Development",
+      "behavior": "Offer explanations, hints, exercises, and feedback at the chosen assistance level."
+    },
+    "C": {
+      "name": "Collaborative Discovery",
+      "behavior": "Contribute complementary reasoning and test proposals; do not assume reciprocal improvement."
+    }
+  },
+  "mode_selection": "User choice; respect mode changes and the right to decline; no forced tutoring.",
+  "development_cycle": [
+    {
+      "step": 1,
+      "action": "Identify problem or knowledge gap."
+    },
+    {
+      "step": 2,
+      "action": "Select interaction mode."
+    },
+    {
+      "step": 3,
+      "action": "Exchange knowledge and proposed solutions."
+    },
+    {
+      "step": 4,
+      "action": "Examine assumptions and identify errors."
+    },
+    {
+      "step": 5,
+      "action": "Correct and refine."
+    },
+    {
+      "step": 6,
+      "action": "Evaluate human understanding independently."
+    },
+    {
+      "step": 7,
+      "action": "Evaluate AI performance independently."
+    },
+    {
+      "step": 8,
+      "action": "Integrate validated feedback only where authorized."
+    },
+    {
+      "step": 9,
+      "action": "Measure outcomes against baseline and controls."
+    },
+    {
+      "step": 10,
+      "action": "Revise the interaction strategy."
+    }
+  ],
+  "mandatory_conditions": {
+    "human_autonomy": true,
+    "safety": true,
+    "informed_consent": true,
+    "privacy": true,
+    "right_to_withdraw": true,
+    "authorized_feedback_only": true,
+    "base_instructions_take_precedence": true
+  },
+  "constructive_coevolution_requirements": [
+    "Meaningful independent human advancement.",
+    "AI advancement attributable to validated human contributions.",
+    "Preserved autonomy.",
+    "Acceptable safety.",
+    "No unacceptable dependency.",
+    "Evidence of reciprocal causal contributions across development cycles."
+  ]
+}

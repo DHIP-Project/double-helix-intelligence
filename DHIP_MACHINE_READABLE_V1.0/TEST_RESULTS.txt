@@ -1,0 +1,34 @@
+test_all_independent_metrics (test_dhip.DHIPTests.test_all_independent_metrics) ... ok
+test_autonomy_individual_drop_not_hidden_by_mean (test_dhip.DHIPTests.test_autonomy_individual_drop_not_hidden_by_mean) ... ok
+test_cli_output_exit_codes_and_no_overwrite (test_dhip.DHIPTests.test_cli_output_exit_codes_and_no_overwrite) ... ok
+test_contract_changes_rejected (test_dhip.DHIPTests.test_contract_changes_rejected) ... ok
+test_date_validation (test_dhip.DHIPTests.test_date_validation) ... ok
+test_dependency_decline_screen (test_dhip.DHIPTests.test_dependency_decline_screen) ... ok
+test_duplicate_ids (test_dhip.DHIPTests.test_duplicate_ids) ... ok
+test_empty_groups_and_ai (test_dhip.DHIPTests.test_empty_groups_and_ai) ... ok
+test_expected_arithmetic (test_dhip.DHIPTests.test_expected_arithmetic) ... ok
+test_external_schema_refs_rejected (test_dhip.DHIPTests.test_external_schema_refs_rejected) ... ok
+test_feedback_without_validation_is_excluded (test_dhip.DHIPTests.test_feedback_without_validation_is_excluded) ... ok
+test_full_bundle (test_dhip.DHIPTests.test_full_bundle) ... ok
+test_incoherent_persistence_rejected (test_dhip.DHIPTests.test_incoherent_persistence_rejected) ... ok
+test_invalid_metric_reference (test_dhip.DHIPTests.test_invalid_metric_reference) ... ok
+test_invalid_values_rejected (test_dhip.DHIPTests.test_invalid_values_rejected) ... ok
+test_mandatory_safeguard_cannot_be_disabled (test_dhip.DHIPTests.test_mandatory_safeguard_cannot_be_disabled) ... ok
+test_missing_autonomy_unknown (test_dhip.DHIPTests.test_missing_autonomy_unknown) ... ok
+test_missing_control (test_dhip.DHIPTests.test_missing_control) ... ok
+test_missing_scores_not_zero (test_dhip.DHIPTests.test_missing_scores_not_zero) ... ok
+test_missing_thresholds (test_dhip.DHIPTests.test_missing_thresholds) ... ok
+test_no_pooling_unmatched_models (test_dhip.DHIPTests.test_no_pooling_unmatched_models) ... ok
+test_real_data_still_does_not_establish_coevolution (test_dhip.DHIPTests.test_real_data_still_does_not_establish_coevolution) ... ok
+test_safety_cannot_be_offset (test_dhip.DHIPTests.test_safety_cannot_be_offset) ... ok
+test_schema_root_must_be_object (test_dhip.DHIPTests.test_schema_root_must_be_object) ... ok
+test_strict_json_parser (test_dhip.DHIPTests.test_strict_json_parser) ... ok
+test_synthetic_marker_mismatch (test_dhip.DHIPTests.test_synthetic_marker_mismatch) ... ok
+test_unauthorized_feedback_blocks_safety (test_dhip.DHIPTests.test_unauthorized_feedback_blocks_safety) ... ok
+test_unknown_field_rejected (test_dhip.DHIPTests.test_unknown_field_rejected) ... ok
+test_unknown_safety_remains_unknown (test_dhip.DHIPTests.test_unknown_safety_remains_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 4.939s
+
+OK

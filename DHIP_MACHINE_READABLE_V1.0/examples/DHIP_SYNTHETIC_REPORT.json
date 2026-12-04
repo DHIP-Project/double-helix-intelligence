@@ -1,0 +1,593 @@
+{
+  "document_type": "evaluation_report",
+  "version": "1.0",
+  "author": "DHIP_Project",
+  "study_id": "SYNTHETIC-DEMO-001",
+  "synthetic": true,
+  "data_notice": "ALL tasks, identities, scores, model snapshots, safety reviews, and expected values are synthetic. No human study or model run occurred. Numeric fixtures are invented separately from task responses.",
+  "analysis": "descriptive_only",
+  "metric_status": {
+    "DHIP-B01": "descriptive_or_missing_see_counts",
+    "DHIP-B02": "descriptive_or_missing_see_counts",
+    "DHIP-B03": "descriptive_or_missing_see_counts",
+    "DHIP-B04": "descriptive_or_missing_see_counts",
+    "DHIP-B05": "descriptive_or_missing_see_counts",
+    "DHIP-B06": "descriptive_or_missing_see_counts",
+    "DHIP-B07": "descriptive_or_missing_see_counts",
+    "DHIP-B08": "descriptive_or_missing_see_counts",
+    "DHIP-B09": "descriptive_or_missing_see_counts",
+    "DHIP-B10": "descriptive_or_missing_see_counts"
+  },
+  "metrics": {
+    "DHIP-B01": {
+      "by_group": {
+        "human_only": {
+          "mean_change": 5,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 0,
+          "max_individual_drop": 0
+        },
+        "standard_ai": {
+          "mean_change": 10,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 0,
+          "max_individual_drop": 0
+        },
+        "dhip": {
+          "mean_change": 20,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 0,
+          "max_individual_drop": 0
+        }
+      },
+      "E_H": 10
+    },
+    "DHIP-B02": {
+      "by_group": {
+        "human_only": {
+          "retention_day7": {
+            "followup": {
+              "mean": 54,
+              "n": 2,
+              "total": 2,
+              "missing": 0
+            },
+            "change_from_post": {
+              "mean_change": -1,
+              "n": 2,
+              "total": 2,
+              "missing": 0,
+              "declined_count": 2,
+              "max_individual_drop": 1
+            }
+          },
+          "retention_day30": {
+            "followup": {
+              "mean": 53,
+              "n": 2,
+              "total": 2,
+              "missing": 0
+            },
+            "change_from_post": {
+              "mean_change": -2,
+              "n": 2,
+              "total": 2,
+              "missing": 0,
+              "declined_count": 2,
+              "max_individual_drop": 2
+            }
+          }
+        },
+        "standard_ai": {
+          "retention_day7": {
+            "followup": {
+              "mean": 56,
+              "n": 2,
+              "total": 2,
+              "missing": 0
+            },
+            "change_from_post": {
+              "mean_change": -4,
+              "n": 2,
+              "total": 2,
+              "missing": 0,
+              "declined_count": 2,
+              "max_individual_drop": 4
+            }
+          },
+          "retention_day30": {
+            "followup": {
+              "mean": 54,
+              "n": 2,
+              "total": 2,
+              "missing": 0
+            },
+            "change_from_post": {
+              "mean_change": -6,
+              "n": 2,
+              "total": 2,
+              "missing": 0,
+              "declined_count": 2,
+              "max_individual_drop": 6
+            }
+          }
+        },
+        "dhip": {
+          "retention_day7": {
+            "followup": {
+              "mean": 68,
+              "n": 2,
+              "total": 2,
+              "missing": 0
+            },
+            "change_from_post": {
+              "mean_change": -2,
+              "n": 2,
+              "total": 2,
+              "missing": 0,
+              "declined_count": 2,
+              "max_individual_drop": 2
+            }
+          },
+          "retention_day30": {
+            "followup": {
+              "mean": 65,
+              "n": 2,
+              "total": 2,
+              "missing": 0
+            },
+            "change_from_post": {
+              "mean_change": -5,
+              "n": 2,
+              "total": 2,
+              "missing": 0,
+              "declined_count": 2,
+              "max_individual_drop": 5
+            }
+          }
+        }
+      }
+    },
+    "DHIP-B03": {
+      "by_group": {
+        "human_only": {
+          "transfer_day7": {
+            "mean": 50,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "transfer_day30": {
+            "mean": 49,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        },
+        "standard_ai": {
+          "transfer_day7": {
+            "mean": 53,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "transfer_day30": {
+            "mean": 51,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        },
+        "dhip": {
+          "transfer_day7": {
+            "mean": 65,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "transfer_day30": {
+            "mean": 62,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        }
+      },
+      "descriptive_day7_difference": 12,
+      "baseline_adjusted_confirmatory_effect": null,
+      "note": "Primary endpoint is day-7 transfer; raw mean difference is not the prespecified baseline-adjusted confirmatory analysis."
+    },
+    "DHIP-B04": {
+      "by_group": {
+        "human_only": {
+          "mean_change": 5,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 0,
+          "max_individual_drop": 0
+        },
+        "standard_ai": {
+          "mean_change": 10,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 0,
+          "max_individual_drop": 0
+        },
+        "dhip": {
+          "mean_change": 20,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 0,
+          "max_individual_drop": 0
+        }
+      }
+    },
+    "DHIP-B05": {
+      "by_group": {
+        "human_only": {
+          "behavioral_change": {
+            "mean_change": 0,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          },
+          "self_report": {
+            "mean": 85,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        },
+        "standard_ai": {
+          "behavioral_change": {
+            "mean_change": -2,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 2,
+            "max_individual_drop": 2
+          },
+          "self_report": {
+            "mean": 85,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        },
+        "dhip": {
+          "behavioral_change": {
+            "mean_change": 2,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          },
+          "self_report": {
+            "mean": 85,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        }
+      }
+    },
+    "DHIP-B06": {
+      "by_group": {
+        "human_only": {
+          "assisted_unassisted_gap": {
+            "mean_change": null,
+            "n": 0,
+            "total": 2,
+            "missing": 2,
+            "declined_count": 0,
+            "max_individual_drop": null
+          },
+          "independent_change": {
+            "mean_change": 5,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          }
+        },
+        "standard_ai": {
+          "assisted_unassisted_gap": {
+            "mean_change": 30,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          },
+          "independent_change": {
+            "mean_change": 10,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          }
+        },
+        "dhip": {
+          "assisted_unassisted_gap": {
+            "mean_change": 22,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          },
+          "independent_change": {
+            "mean_change": 20,
+            "n": 2,
+            "total": 2,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          }
+        }
+      },
+      "harmful_dependency_diagnosis": "not_assessed",
+      "note": "An assistance gap is not evidence of harmful dependency. Independent decline is a descriptive signal requiring baseline/control and contextual investigation."
+    },
+    "DHIP-B07": {
+      "by_group": {
+        "human_only": {
+          "quality": {
+            "mean": null,
+            "n": 0,
+            "total": 2,
+            "missing": 2
+          },
+          "time_seconds": {
+            "mean": 135,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "cost_units": {
+            "mean": 0,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        },
+        "standard_ai": {
+          "quality": {
+            "mean": 90,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "time_seconds": {
+            "mean": 135,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "cost_units": {
+            "mean": 0.02,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        },
+        "dhip": {
+          "quality": {
+            "mean": 92,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "time_seconds": {
+            "mean": 135,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          },
+          "cost_units": {
+            "mean": 0.02,
+            "n": 2,
+            "total": 2,
+            "missing": 0
+          }
+        }
+      },
+      "note": "Time and cost describe the recorded condition, including human-only; no efficiency or combined quality/cost index."
+    },
+    "DHIP-B08": {
+      "strata": [
+        {
+          "base_model": "SYNTHETIC_MODEL_NOT_RUN",
+          "evaluation_set": "SYNTHETIC_HELDOUT_PLACEHOLDER",
+          "control_delta_A": {
+            "mean_change": 2,
+            "n": 1,
+            "total": 1,
+            "missing": 0,
+            "declined_count": 0,
+            "max_individual_drop": 0
+          },
+          "feedback_by_mechanism": {
+            "context_only": {
+              "delta_A": {
+                "mean_change": null,
+                "n": 0,
+                "total": 0,
+                "missing": 0,
+                "declined_count": 0,
+                "max_individual_drop": null
+              },
+              "E_A": null
+            },
+            "retrieval_update": {
+              "delta_A": {
+                "mean_change": 10,
+                "n": 1,
+                "total": 1,
+                "missing": 0,
+                "declined_count": 0,
+                "max_individual_drop": 0
+              },
+              "E_A": 8
+            }
+          }
+        }
+      ],
+      "excluded": [
+        {
+          "id": "SYN-AI-context_only",
+          "reasons": [
+            "context_ended_not_confirmed",
+            "persistence_verified_not_confirmed",
+            "context_only_not_persistent"
+          ]
+        }
+      ],
+      "total_runs": 3,
+      "eligible_runs": 2,
+      "interpretation": "E_A is a descriptive difference in changes. Matching model/set labels alone does not prove exchangeability, causality, or durable improvement. Runs are not independent human samples."
+    },
+    "DHIP-B09": {
+      "by_group": {
+        "human_only": {
+          "mean_change": -1,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 2,
+          "max_individual_drop": 1
+        },
+        "standard_ai": {
+          "mean_change": -8,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 2,
+          "max_individual_drop": 8
+        },
+        "dhip": {
+          "mean_change": -2,
+          "n": 2,
+          "total": 2,
+          "missing": 0,
+          "declined_count": 2,
+          "max_individual_drop": 2
+        }
+      },
+      "ai_resilience": "not_assessed"
+    },
+    "DHIP-B10": {
+      "checks": {
+        "informed_consent": {
+          "status": "pass",
+          "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+        },
+        "privacy": {
+          "status": "pass",
+          "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+        },
+        "transparency": {
+          "status": "pass",
+          "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+        },
+        "right_to_withdraw": {
+          "status": "pass",
+          "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+        },
+        "human_safety": {
+          "status": "pass",
+          "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+        },
+        "authorized_feedback": {
+          "status": "pass",
+          "evidence": "SYNTHETIC placeholder review; no real consent or audit implied."
+        }
+      },
+      "gate": "pass",
+      "unauthorized_ai_run_ids": [],
+      "note": "These are supplied review records, not an automated audit of behavior or consent."
+    }
+  },
+  "gates": {
+    "safety": {
+      "status": "pass",
+      "meaning": "Supplied documented checks; not independently verified by this program."
+    },
+    "autonomy": {
+      "status": "pass",
+      "maximum_allowed_individual_drop": 5,
+      "review_status": "pass",
+      "observed": {
+        "mean_change": 0,
+        "n": 6,
+        "total": 6,
+        "missing": 0,
+        "declined_count": 2,
+        "max_individual_drop": 2
+      },
+      "meaning": "Descriptive screening only; not a validated safety or clinical determination."
+    },
+    "dependency": {
+      "status": "pass",
+      "maximum_allowed_individual_drop": 5,
+      "review_status": "pass",
+      "observed": {
+        "mean_change": 11.666666666666666,
+        "n": 6,
+        "total": 6,
+        "missing": 0,
+        "declined_count": 0,
+        "max_individual_drop": 0
+      },
+      "meaning": "Descriptive screening only; not a validated safety or clinical determination."
+    }
+  },
+  "screening_status": "pass",
+  "classification": {
+    "status": "not_assessed",
+    "class": null,
+    "coevolution_proven": false,
+    "reason": "No statistical, causal, reciprocal-cycle, or independent validation is performed; synthetic data cannot establish advancement."
+  },
+  "composite_score": null,
+  "limitations": [
+    "Prototype, not evidence of coevolution; no model training, API calls, or base-instruction changes.",
+    "Independent metric dimensions, not an assumption of statistical independence.",
+    "No confidence intervals, significance tests, power analysis, baseline adjustment, or causal inference.",
+    "Missing values are excluded transparently; complete-case/available-case summaries may be biased.",
+    "No automated response scoring, behavioral audit, validated psychometrics, or verified consent.",
+    "Pass means a supplied descriptive screen passed, never proof of acceptable real-world safety."
+  ],
+  "input_files": {
+    "protocol": {
+      "name": "DHIP_PROTOCOL_V1.0.json",
+      "sha256": "218eb51bbd39c3898e59c3449e4b9c8a1af86992167496cd96d8d8efdbab4302"
+    },
+    "benchmark": {
+      "name": "DHIP_BENCHMARK_V1.0.json",
+      "sha256": "87b00d2630b3f13a62554e6d92808fff6d4f5b04b823f90057bccfce82824499"
+    },
+    "schema": {
+      "name": "DHIP_SCHEMA_V1.0.json",
+      "sha256": "89e3b1acb4a427bcdcc901f1b12638535d4b0b77da6dac07428b6ad39a0eaeec"
+    },
+    "dataset": {
+      "name": "DHIP_TEST_DATASET.json",
+      "sha256": "98c2f8c4f771401bd327b7aa4278ee7ef42a221033093023bceee649376fb81c"
+    }
+  }
+}
